@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.camilo13.tonada",
+      "sha256_cert_fingerprints": ["F6:80:33:2C:AB:DC:61:13:80:1F:AA:85:75:9E:66:4D:54:29:1E:53:BB:9C:00:70:A5:E7:AD:90:4B:3F:19:28"]
+    }
+  }
+]
